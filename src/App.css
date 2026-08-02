@@ -8,3 +8,10 @@
 .card {
   padding: 2em;
 }
+
+img {
+  width: 90vw;
+  max-width: 800px;
+  height: auto;
+  object-fit: cover;
+}
